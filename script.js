@@ -3,7 +3,7 @@
 // ============================================================
 //
 // LOCAL API:
-const API_URL = "http://127.0.0.1:8000/predict";
+const API_URL = "https://selection-erupt-lantern.ngrok-free.dev/predict";
 //
 // WHEN YOU DEPLOY TO RENDER:
 // Change the line above to:
